@@ -1,0 +1,11 @@
+# datos: se regeneran con los pasos 1 y 2
+datos/
+
+# de resultados solo se suben los pesos
+resultados/*
+!resultados/modelos/
+resultados/modelos/*
+!resultados/modelos/*.pt
+
+__pycache__/
+.ipynb_checkpoints/
